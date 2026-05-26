@@ -54,15 +54,12 @@ PDFs hosted at [sergeisolovev.com/papers/](https://sergeisolovev.com/publication
 ![LangChain](https://img.shields.io/badge/LangChain-1f2937?style=flat-square&logoColor=b38a5a)
 ![LaTeX](https://img.shields.io/badge/LaTeX-1f2937?style=flat-square&logo=latex&logoColor=b38a5a)
 
-### Activity
+### Profile
 
-<a href="https://github.com/SergeySolovyev">
-  <img src="https://github-readme-stats.vercel.app/api?username=SergeySolovyev&hide=issues&show_icons=true&hide_border=true&include_all_commits=true&count_private=false&card_width=480&title_color=b38a5a&icon_color=b38a5a&text_color=334155&bg_color=f4f3ef" alt="Sergei's GitHub stats" />
-</a>
-
-<a href="https://github.com/SergeySolovyev">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SergeySolovyev&layout=compact&hide_border=true&langs_count=8&card_width=480&title_color=b38a5a&text_color=334155&bg_color=f4f3ef" alt="Most-used languages" />
-</a>
+[![Followers](https://img.shields.io/github/followers/SergeySolovyev?style=flat-square&logo=github&color=b38a5a&labelColor=1f2937&label=Followers)](https://github.com/SergeySolovyev?tab=followers)
+[![Stars](https://img.shields.io/github/stars/SergeySolovyev?style=flat-square&logo=github&color=b38a5a&labelColor=1f2937&label=Stars)](https://github.com/SergeySolovyev?tab=stars)
+[![Repos](https://img.shields.io/badge/Public%20repos-68-b38a5a?style=flat-square&logo=github&labelColor=1f2937)](https://github.com/SergeySolovyev?tab=repositories)
+[![Site](https://img.shields.io/badge/web-sergeisolovev.com-b38a5a?style=flat-square&logo=googlechrome&logoColor=b38a5a&labelColor=1f2937)](https://sergeisolovev.com)
 
 ### Connect
 
@@ -73,4 +70,4 @@ PDFs hosted at [sergeisolovev.com/papers/](https://sergeisolovev.com/publication
 | Affiliation | HSE University, Faculty of Computer Science |
 | Author IDs | [figshare/23264342](https://figshare.com/authors/Sergei_Solovev/23264342) · [OpenAlex/A5127404993](https://openalex.org/A5127404993) |
 
-<sub>Last updated: 26 May 2026 · Made with [github-readme-stats](https://github.com/anuraghazra/github-readme-stats)</sub>
+<sub>Last updated: 26 May 2026</sub>
