@@ -71,3 +71,4 @@ PDFs hosted at [sergeisolovev.com/papers/](https://sergeisolovev.com/publication
 | Author IDs | [figshare/23264342](https://figshare.com/authors/Sergei_Solovev/23264342) · [OpenAlex/A5127404993](https://openalex.org/A5127404993) |
 
 <sub>Last updated: 26 May 2026</sub>
+
